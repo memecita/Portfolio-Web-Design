@@ -16,7 +16,7 @@ const proyectos = [
     {
         nombre: "Hotel El Prisma",
         descripcion: "Página de hotel de ejemplo.",
-        imagen: "proyecto7.PNG",
+        imagen: "proyecto8.PNG",
         tecnologias: ["CANVA"],
         enlace: "https://boar-mcjyms.my.canva.site/"
     },
@@ -38,6 +38,13 @@ const proyectos = [
         nombre: "Carrusel de productos",
         descripcion: "Mi favorito, un carrusel basado en una pastelería.",
         imagen: "proyecto5.png",
+        tecnologias: ["HTML", "CSS", "JAVASCRIPT"],
+        enlace: "https://memecita.github.io/Carrusel-Pastel/"
+    },
+     {
+        nombre: "Página con Figma",
+        descripcion: "Tienda virtual con productos..",
+        imagen: "proyecto7.png",
         tecnologias: ["HTML", "CSS", "JAVASCRIPT"],
         enlace: "https://memecita.github.io/Carrusel-Pastel/"
     },
