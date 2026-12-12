@@ -45,8 +45,8 @@ const proyectos = [
         nombre: "Página con Figma",
         descripcion: "Tienda virtual con productos..",
         imagen: "proyecto7.png",
-        tecnologias: ["HTML", "CSS", "JAVASCRIPT"],
-        enlace: "https://memecita.github.io/Carrusel-Pastel/"
+        tecnologias:  ["FIGMA"],
+        enlace: "https://www.figma.com/design/ZFCngBwVRWJCbiSKNQC3gv/Storeme?node-id=0-1&p=f&t=5tPbU59VZjL6iwQy-0"
     },
     {
         nombre: "Página con Figma",
