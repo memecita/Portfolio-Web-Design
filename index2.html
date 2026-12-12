@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inspiración</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-width: 320px;
+            background-color: #f5f0f8;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #40364b;
+            padding: 25px 16px;
+        }
+
+        h1 {
+            margin: 25px 0;
+            color: #7954a5;
+            font-size: 32px;
+            text-align: center;
+        }
+
+        .volver {
+            display: table;
+            margin: 10px auto 25px;
+            padding: 10px 18px;
+            border-radius: 10px;
+            background-color: #c2afd3;
+            color: white;
+            font-size: 17px;
+            text-decoration: none;
+        }
+
+        .volver:hover {
+            background-color: #a98bc2;
+        }
+
+        .contenido {
+            width: min(850px, 92%);
+            margin: 22px auto;
+            padding: 25px;
+            border-radius: 12px;
+            background-color: white;
+            box-shadow: 0 3px 12px rgba(64, 54, 75, 0.08);
+            font-size: 17px;
+        }
+
+        .contenido h2 {
+            margin-bottom: 15px;
+            color: #7954a5;
+            font-size: 23px;
+        }
+
+        .contenido p {
+            margin-bottom: 9px;
+            line-height: 1.6;
+        }
+
+        .contenido a {
+            display: inline-block;
+            margin-top: 8px;
+            color: #7954a5;
+            overflow-wrap: anywhere;
+        }
+
+        .contenido img {
+            display: block;
+            width: min(60%, 500px);
+            height: auto;
+            margin: 15px auto;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 18px 10px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+            .contenido {
+                width: 100%;
+                padding: 18px;
+                font-size: 15px;
+            }
+
+            .contenido h2 {
+                font-size: 20px;
+            }
+
+            .contenido img {
+                width: 100%;
+            }
+
+            .volver {
+                font-size: 15px;
+            }
+        }
+
+        /* Animaciones y detalles adicionales de la página de inspiración */
+        html { scroll-behavior: smooth; }
+        body { animation: inspiracion-fondo 0.8s ease both; }
+        @keyframes inspiracion-fondo {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        h1 { animation: inspiracion-titulo 0.8s ease both; }
+        @keyframes inspiracion-titulo {
+            from { opacity: 0; transform: translateY(-18px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .contenido {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity 0.7s ease, transform 0.7s ease, box-shadow 0.3s ease;
+        }
+        .contenido.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .contenido:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(64, 54, 75, 0.14);
+        }
+        .contenido a {
+            transition: color 0.25s ease, letter-spacing 0.25s ease;
+        }
+        .contenido a:hover {
+            color: #a98bc2;
+            letter-spacing: 0.4px;
+        }
+        .contenido img {
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .contenido img:hover {
+            transform: scale(1.025);
+            box-shadow: 0 9px 22px rgba(64, 54, 75, 0.16);
+        }
+        .volver {
+            transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .volver:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 7px 17px rgba(64, 54, 75, 0.15);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+            .contenido { opacity: 1; transform: none; }
+        }
+
+    </style>
+    <style>
+/* mejoras2.css — para index2.html. Poné el <link> justo antes de </head>. */
+body::before, body::after { content:""; position:fixed; z-index:-1; width:46vmax; height:46vmax; border-radius:50%;
+  filter:blur(70px); opacity:.55; pointer-events:none; animation:orbe 20s ease-in-out infinite alternate; }
+body::before { top:-15vmax; left:-12vmax; background:#d9b8f0; }
+body::after { bottom:-18vmax; right:-14vmax; background:#c2afd3; animation-delay:-9s; }
+@keyframes orbe { to { transform:translate(8vmax,6vmax) scale(1.12); } }
+
+h1 { background:linear-gradient(100deg,#7954a5,#b58ae0,#7954a5); background-size:200% auto;
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  animation:inspiracion-titulo .8s ease both, brillo 5s linear infinite; }
+@keyframes brillo { to { background-position:200% center; } }
+
+.contenido h2::after { content:""; display:block; width:0; height:3px; margin-top:8px; border-radius:3px;
+  background:linear-gradient(90deg,#7954a5,#c2afd3); transition:width .9s .3s ease; }
+.contenido.visible h2::after { width:70px; }
+.contenido.visible p { animation:texto-in .7s ease backwards; }
+.contenido.visible p:nth-of-type(2) { animation-delay:.15s; }
+.contenido.visible p:nth-of-type(3) { animation-delay:.3s; }
+.contenido.visible p:nth-of-type(4) { animation-delay:.45s; }
+@keyframes texto-in { from { opacity:0; transform:translateY(12px); } }
+
+.contenido img { clip-path:inset(0 0 100% 0); transition:clip-path 1s .2s ease, transform .4s ease, box-shadow .4s ease; }
+.contenido.visible img { clip-path:inset(0); }
+.contenido a { background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat; transition:background-size .3s ease, color .25s ease, letter-spacing .25s ease; }
+.contenido a:hover { background-size:100% 2px; }
+
+.volver { position:relative; overflow:hidden; }
+.volver::before { content:""; position:absolute; inset:0; background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.4) 50%,transparent 65%);
+  transform:translateX(-120%); transition:transform .6s ease; }
+.volver:hover::before { transform:translateX(120%); }
+
+    </style>
+</head>
+<body>
+    <a class="volver" href="index.html">Volver al Inicio</a>
+
+    <h1>Portfolios de referencia</h1>
+
+    <section class="contenido">
+        <h2>Portfolio 1</h2>
+        <p>Este portfolio me inspiró en la combinación de colores, en los botones interactivos y en la manera en la que la información está organizada en secciones que no se confunden. Además, también me ayudó a pensar qué quería poner debajo de la imagen y a acomodar el formulario del final y el cuadro de datos que está a su lado.</p>
+        <a href="https://danielgonzalesdev.com/" target="_blank" rel="noopener noreferrer">Ver Portfolio</a>
+    </section>
+
+    <section class="contenido">
+        <h2>Portfolio 2</h2>
+        <p>Este portfolio me ayudó a imaginar cómo quería tener la primera sección, la cual contiene una imagen sobre mí y un pequeño texto o mensaje con mi correo y mi rol de estudiante.</p>
+        <a href="https://codepen.io/victorfreecodecamp/pen/OgvRwR" target="_blank" rel="noopener noreferrer">Ver Portfolio</a>
+    </section>
+
+    <section class="contenido">
+        <h2>Portfolio 3</h2>
+        <p>Este portfolio me dio la idea sobre el cuadro de datos del final y también las partes pequeñas interactivas de la página, como cuadros que cambian de color, textos que también cambian y la idea de agregar el carrusel con el que ya trabajamos.</p>
+        <a href="https://portafoliomiguel-yamunaque.vercel.app/" target="_blank" rel="noopener noreferrer">Ver Portfolio</a>
+    </section>
+
+    <section class="contenido">
+        <img src="fotoporta.jpg" alt="Imagen que sirvió como inspiración para el diseño">
+        <p>Y por último, me inspiré en esta imagen que vi por Google para hacer la paleta de colores oscuros y el cuadro de "Sobre mí", además de la pequeña descripción que hay al inicio debajo de mi foto.</p>
+    </section>
+
+    <section class="contenido">
+        <h2>Mis decisiones de diseño</h2>
+        <p>Bueno, quería tener una paleta de colores llamativos pero que a la vez se complementaran entre sí. Entonces elegí mi color favorito, el violeta, y empecé a poner una tonalidad diferente en varias partes y en otras iguales. Por ejemplo, el header, el footer, los cuadros con texto y el formulario tienen la misma tonalidad porque son lo que más importa de la página. Después están los títulos de los datos, que también los ordené y puse otros tonos para que resalte el subtítulo de cada sección.</p>
+        <p>También decidí el cambio de colores al interactuar con los textos o cuadros. Intenté crear un carrusel como el que hicimos en la última clase y utilicé el tipo de letra que me pareció más serio. Además, decidí juntar las habilidades y herramientas con otro cuadro con más información resumida.</p>
+    </section>
+
+    <section class="contenido">
+        <h2>Qué aprendí en este proceso</h2>
+        <p>Aprendí que algunas cosas no van a salir perfectas por más que lo intentes y modifiques (por el tamaño del carrusel jakdjakds). Descubrí que puedo hacer más de lo que quería. Mi parte favorita es el inicio con la imagen y el cuadro de Sobre mí. Pensé que iba a quedar horrible, pero me gustó el resultado.</p>
+        <p>También descubrí varias cosas, como para qué sirven margin-bottom y margin-top, cómo puedo usar :hover, la idea del formulario que funciona y lo fácil que se hace todo cuando usás :root para los colores.</p>
+        <p>Lo más difícil fue el carrusel. Estuve casi una hora intentando que quedara centrado y que las capturas se vieran bien. También se me dificultó cambiar las clases porque reutilicé código de mi página anterior.</p>
+        <p>No cambiaría nada de la página, quizás le agregaría más información, pero sería muy pesado para mi gusto. Me entretuve mucho haciendo esto y lo volvería a hacer otra vez. Eso es todo jijiji.</p>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const bloques = document.querySelectorAll(".contenido");
+
+            if ("IntersectionObserver" in window) {
+                const observador = new IntersectionObserver(function(entradas, observer) {
+                    entradas.forEach(function(entrada) {
+                        if (entrada.isIntersecting) {
+                            entrada.target.classList.add("visible");
+                            observer.unobserve(entrada.target);
+                        }
+                    });
+                }, { threshold: 0.12 });
+
+                bloques.forEach(function(bloque) {
+                    observador.observe(bloque);
+                });
+            } else {
+                bloques.forEach(function(bloque) {
+                    bloque.classList.add("visible");
+                });
+            }
+        });
+    </script>
+</body>
+</html>

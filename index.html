@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Romero Ángeles</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="indexjs.js" defer></script>
+</head>
+<body>
+    <div class="barra-progreso" id="barra-progreso" aria-hidden="true"></div>
+    <header class="Encabezado" id="Inicio">
+        <nav class="Contenedor" aria-label="Navegación principal">
+            <a class="logo" href="#Inicio">Mi Portfolio</a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                type="button" aria-label="Abrir menú" aria-expanded="false"
+                aria-controls="menu-principal">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="Menu-links" id="menu-principal">
+                <li class="Menu-item"><a href="#Inicio">Inicio</a></li>
+                <li class="Menu-item"><a href="#Sobremi">Sobre mí</a></li>
+                <li class="Menu-item"><a href="#Proyectos">Proyectos</a></li>
+                <li class="Menu-item"><a href="#Contacto">Contacto</a></li>
+                <li class="Menu-item"><a href="index2.html">Inspiración</a></li>
+                <li class="Menu-item">
+                    <button class="botoncolor" id="btn-tema" type="button">Modo Oscuro</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="decoracion" aria-hidden="true">✩₊˚.⋆☾⋆⁺₊✧ ✩₊˚.⋆☾⋆⁺₊✧ ✩₊˚.⋆☾⋆⁺₊✧ ✩₊˚.⋆☾⋆⁺₊✧</div>
+
+    <main>
+        <section class="banner">
+            <div class="Presentacion">
+                <img src="angelesfoto.png" alt="Foto de presentación" class="Mi-foto">
+                <div class="presentacion-texto">
+                    <h1>Hola, soy</h1>
+                    <p class="Mi-nombre">Romero Ángeles</p>
+                    <p class="descripcion1">Estudiante de Tecnicatura en Programación.</p>
+                    <a class="contactame" href="#Contacto">Contactame</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="decoracion decoracion-inversa" aria-hidden="true">✩₊˚.⋆☾⋆⁺₊✧ ✩₊˚.⋆☾⋆⁺₊✧ ✩₊˚.⋆☾⋆⁺₊✧ ✩₊˚.⋆☾⋆⁺₊✧</div>
+
+        <section id="Acercade" class="acerca">
+            <div class="acerca-contenido">
+                <h2>Desarrolladora Web Junior | Programadora</h2>
+                <p>Hola. Soy Ángeles Romero, estudiante de Tecnicatura en Programación. Me dedico a construir la estructura y el estilo de páginas web utilizando HTML, CSS y JavaScript. Además, tengo conocimientos en Python, PHP y SWI-Prolog.</p>
+                <p>Sigo perfeccionando mis habilidades, por lo que en mi portfolio vas a poder explorar proyectos enfocados en el diseño y desarrollo web. Busco seguir aprendiendo, colaborar en proyectos y aportar mis conocimientos.</p>
+            </div>
+        </section>
+
+        <section class="Sobremi seccion" id="Sobremi">
+            <h2 class="pregunta">¿Quién soy?</h2>
+            <h2 class="subtitulos">Un poco sobre mí</h2>
+            <p class="sobre-intro">Conocé un poco más sobre mis intereses, conocimientos y las herramientas que utilizo.</p>
+            <a class="volver" href="#Inicio">Volver al Inicio</a>
+
+            <div class="datos-contenedor">
+                <article class="tarjeta-perfil tarjeta-informacion">
+                    <div class="tarjeta-icono" aria-hidden="true">✦</div>
+                    <p class="tarjeta-etiqueta">CONOCEME</p>
+                    <h3>Mi información</h3>
+
+                    <div class="dato-perfil">
+                        <span class="dato-titulo">Especialidad</span>
+                        <p>Programación y diseño web</p>
+                    </div>
+
+                    <div class="dato-perfil">
+                        <span class="dato-titulo">Intereses y hobbies</span>
+                        <p>Lectura y dibujo tradicional</p>
+                    </div>
+
+                    <div class="dato-perfil">
+                        <span class="dato-titulo">Idiomas</span>
+                        <p>Español e inglés</p>
+                    </div>
+                </article>
+
+                <article class="tarjeta-perfil tarjeta-habilidades">
+                    <div class="tarjeta-icono" aria-hidden="true">⌘</div>
+                    <p class="tarjeta-etiqueta">LO QUE SÉ HACER</p>
+                    <h3>Habilidades</h3>
+                    <p class="tarjeta-descripcion">Lenguajes y tecnologías que conozco y utilizo en mis proyectos.</p>
+                    <div class="etiquetas">
+                        <span>HTML5</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>PHP</span>
+                        <span>SWI-Prolog</span>
+                        <span>POO</span>
+                        <span>Python</span>
+                        <span>MySQL</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-perfil tarjeta-herramientas">
+                    <div class="tarjeta-icono" aria-hidden="true">⚙</div>
+                    <p class="tarjeta-etiqueta">MI ESPACIO DE TRABAJO</p>
+                    <h3>Herramientas</h3>
+                    <p class="tarjeta-descripcion">Programas y plataformas que uso para desarrollar, diseñar y organizar mis trabajos.</p>
+                    <div class="etiquetas">
+                        <span>Visual Studio Code</span>
+                        <span>XAMPP</span>
+                        <span>GitHub</span>
+                        <span>Figma</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="Proyectos" class="seccion proyectos-seccion">
+            <h2 class="pregunta">¿Cuáles son mis proyectos?</h2>
+            <h2 class="subtitulos">Mis proyectos</h2>
+            <a class="volver" href="#Inicio">Volver al Inicio</a>
+            <p class="texto-centro">Proyectos que realicé durante 2025 y 2026.</p>
+
+            <div class="carrusel-contenedor">
+                <div class="carrusel-wrapper">
+                    <div class="carrusel-track" id="carrusel-track"></div>
+                </div>
+
+                <div class="carrusel-controles">
+                    <button class="flecha" id="btn-anterior" type="button" aria-label="Proyectos anteriores">❮</button>
+                    <div class="indicadores" id="indicadores-proyectos" aria-label="Páginas del carrusel"></div>
+                    <button class="flecha" id="btn-siguiente" type="button" aria-label="Proyectos siguientes">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="Contacto" class="seccion contacto-seccion">
+            <h2 class="pregunta">Contáctame</h2>
+            <h2 class="subtitulos">Contacto</h2>
+            <a class="volver" href="#Inicio">Volver al Inicio</a>
+
+            <div class="contacto-contenedor">
+                <form class="Contacto" action="https://formspree.io/f/mbgojozp" method="POST">
+                    <fieldset>
+                        <legend>Enviame un mensaje</legend>
+                        <label for="nombre">Tu nombre</label>
+                        <input id="nombre" type="text" name="nombre" required>
+
+                        <label for="email">Tu correo</label>
+                        <input id="email" type="email" name="email" required>
+
+                        <label for="mensaje">¡Detallame tu consulta!</label>
+                        <textarea id="mensaje" name="message" rows="5" required></textarea>
+
+                        <button type="submit">Enviar mensaje</button>
+                    </fieldset>
+                </form>
+
+                <div class="datos-contacto">
+                    <h3>Datos de contacto</h3>
+                    <p>GitHub:</p>
+                    <a href="https://github.com/memecita" target="_blank" rel="noopener noreferrer">Entrar al perfil</a>
+                    <p class="nota-contacto">También podés comunicarte mediante el formulario.</p>
+
+                    <div class="redes">
+                        <a href="https://www.instagram.com/TU-USUARIO" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://github.com/memecita" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@TU-USUARIO" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <nav class="lista-footer" aria-label="Navegación del pie de página">
+            <ul class="Menu-links2">
+                <li><a href="#Inicio">Inicio</a></li>
+                <li><a href="#Acercade">Acerca de</a></li>
+                <li><a href="#Contacto">Contacto</a></li>
+                <li><a href="index2.html">Inspiración</a></li>
+            </ul>
+            <p>© Todos los derechos reservados.</p>
+        </nav>
+    </footer>
+    <button class="volver-arriba" id="volver-arriba" type="button" aria-label="Volver arriba">↑</button>
+</body>
+</html>
