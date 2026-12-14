@@ -35,11 +35,11 @@ const proyectos = [
         enlace: "https://memecita.github.io/Calculadora/"
     },
     {
-        nombre: "Carrusel de productos",
+        nombre: "Pasteleria Papatolio",
         descripcion: "Mi favorito, un carrusel basado en una pastelería.",
         imagen: "proyecto5.png",
         tecnologias: ["HTML", "CSS", "JAVASCRIPT"],
-        enlace: "https://memecita.github.io/Carrusel-Pastel/"
+        enlace: "https://memecita.github.io/Pasteleria-Papatolio/"
     },
      {
         nombre: "Página con Figma",
