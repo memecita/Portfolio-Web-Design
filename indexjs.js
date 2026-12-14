@@ -25,7 +25,7 @@ const proyectos = [
         descripcion: "Página con temática de veterinaria y varias secciones.",
         imagen: "proyecto3.png",
         tecnologias: ["HTML", "CSS"],
-        enlace: "https://memecita.github.io/P-gina-Veterinaria/"
+        enlace: "https://memecita.github.io/Veterinaria/"
     },
     {
         nombre: "Calculadora con JS",
