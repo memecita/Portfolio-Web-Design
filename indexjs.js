@@ -54,6 +54,13 @@ const proyectos = [
         imagen: "Proyecto 6.png",
         tecnologias: ["FIGMA"],
         enlace: "https://www.figma.com/design/9rvaevp0sTdJCTIq0Fka0f/Sin-t%C3%ADtulo?node-id=14-144&t=hcdxjgM12nItZGRp-0"
+    },
+    {
+        nombre: "Panaderia H & R",
+        descripcion: "Panaderia y catalogo de facturas.",
+        imagen: "proyecto9.png",
+        tecnologias: ["JS", "HTML", "CSS"],
+        enlace: "https://memecita.github.io/Panadera-hyr/"
     }
 ];
 
